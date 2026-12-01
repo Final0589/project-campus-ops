@@ -1,6 +1,6 @@
 ---
 home: true
-heroImage: /logo.png
+heroImage: /images/00-站点与公共/多媒体教学Wiki-标志.png
 heroText: 多媒体教学Wiki
 tagline: 一线教师和电教委员关于多媒体电脑的使用问题
 actionText: 开始使用 →
